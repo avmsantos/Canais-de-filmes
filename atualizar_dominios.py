@@ -10,7 +10,7 @@ DOMINIOS = [
     "http://cudcue.art",
 ]
 
-CAMINHO_TESTE = "/m3u-ts/342250/Z69gka"
+CAMINHO_TESTE = "/m3u-ts/765454/24S5Qb"
 
 
 def encontrar_dominio_ativo():
